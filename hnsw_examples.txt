@@ -1,0 +1,125 @@
+QUERY: It samples the Scott McKenzie song, "San Francisco (Be Sure to Wear Flowers in Your Hair)", and "California Dreamin'" by The Mamas & the Papas.
+  -- brute force --
+    The song's lyrics are an ode to the city of San Francisco in Northern California.
+    In addition to Fall's score, it featuring songs by Jerome Kern and others, with additional lyrics Adrian Ross and others.
+    The song's beat contains samples from "You Make the Sun Shine" by The Temprees and "What It Is" by The Temptations.
+    The song plays during the opening and end credits.
+    The song is all about wet dreams filled with sexual innuendos and pop culture references.
+    It is based on the lyrics from "A Dagger Through the Heart of St. Angeles".
+    It is a sentimental song in the tradition of "Don't Sit Under the Apple Tree" or "I'll Be Seeing You".
+    The song was used in a Rimmel make up advert.
+    The song was written by Stefani and Williams and produced by The Neptunes.
+    The song has been featured in several Hollywood movies.
+  -- HNSW (M=16, efc=200, ef=50) --
+    The song's lyrics are an ode to the city of San Francisco in Northern California.
+    In addition to Fall's score, it featuring songs by Jerome Kern and others, with additional lyrics Adrian Ross and others.
+    The song's beat contains samples from "You Make the Sun Shine" by The Temprees and "What It Is" by The Temptations.
+    The song plays during the opening and end credits.
+    The song is all about wet dreams filled with sexual innuendos and pop culture references.
+    It is based on the lyrics from "A Dagger Through the Heart of St. Angeles".
+    It is a sentimental song in the tradition of "Don't Sit Under the Apple Tree" or "I'll Be Seeing You".
+    The song was used in a Rimmel make up advert.
+    The song was written by Stefani and Williams and produced by The Neptunes.
+    The song has been featured in several Hollywood movies.
+  -- add k-d tree and random projection results here --
+
+QUERY: A church historian, David L. Holmes is Walter G. Mason Professor of Religious Studies, Emeritus, at the College of William and Mary.
+  -- brute force --
+    He is currently a tenured associate professor of religion at Temple University.
+    David R. Ignatius (May 26, 1950), is an American journalist and novelist.
+    He is currently a professor of history at the City University of New York.
+    The editors-in-chief are James Mueller (University of Florida), Loren Stuckenbruck (Princeton Theological Seminary), and Robert Hayward (University of Durham).
+    From 2012 to 2015, she was Professor of Religious Studies and Classics at Yale University.
+    Professor Fels was assisted by Dr David Cousins.
+    He is a Professor Emeritus of Philosophy at Ruhr University, Bochum, Germany, and a Senior Research Scholar Emeritus at the Kennedy Institute of Ethics at Georgetown University, Washington DC.
+    The Faculty aims to form professors and researchers in the field of History and Cultural Patrimony of the Church.
+    Ross Brann is an American religion historian currently the Milton R. Konvitz Professor of Judeo-Islamic at Cornell University.
+    He is a Fellow of the Hastings Center, a bioethics research institution.
+  -- HNSW (M=16, efc=200, ef=50) --
+    He is currently a tenured associate professor of religion at Temple University.
+    David R. Ignatius (May 26, 1950), is an American journalist and novelist.
+    He is currently a professor of history at the City University of New York.
+    The editors-in-chief are James Mueller (University of Florida), Loren Stuckenbruck (Princeton Theological Seminary), and Robert Hayward (University of Durham).
+    From 2012 to 2015, she was Professor of Religious Studies and Classics at Yale University.
+    He is a Professor Emeritus of Philosophy at Ruhr University, Bochum, Germany, and a Senior Research Scholar Emeritus at the Kennedy Institute of Ethics at Georgetown University, Washington DC.
+    The Faculty aims to form professors and researchers in the field of History and Cultural Patrimony of the Church.
+    Ross Brann is an American religion historian currently the Milton R. Konvitz Professor of Judeo-Islamic at Cornell University.
+    He is a Fellow of the Hastings Center, a bioethics research institution.
+    He took his PhD in History at Columbia University and is a Professor of History at Loyola University Chicago.
+  -- add k-d tree and random projection results here --
+
+QUERY: Liga side Grenchen, as Kurt Baumann the head coach of the team is his father.
+  -- brute force --
+    He is also the clubs goalkeeper coach.
+    His father is former Latvian national team player and current HK Riga coach Leonids Tambijevs.
+    He has coached KV Courtrai, Royal Antwerp FC twice, Casino SW Bregenz (Austrian Football Bundesliga), K Lierse SK and KV Red Star Waasland.
+    For his father, currently manager at Middlesbrough, see Tony Pulis.
+    His twin brother Freddy is footballer too.
+    SpVgg Ruhmannsfelden is a German association football club from the municipality of Ruhmannsfelden, Bavaria.
+    He is also a principal member of Jaguar Sports Coaching.
+    He has a German mother and a Chadian father.
+    Since 2017 he is the coach of fellow Romanian Ana Bogdan.
+    The stela is dedicated by Ruiu to his parents, his father Teti Djawia and his mother Ahhotep.
+  -- HNSW (M=16, efc=200, ef=50) --
+    He is also the clubs goalkeeper coach.
+    His father is former Latvian national team player and current HK Riga coach Leonids Tambijevs.
+    He has coached KV Courtrai, Royal Antwerp FC twice, Casino SW Bregenz (Austrian Football Bundesliga), K Lierse SK and KV Red Star Waasland.
+    His twin brother Freddy is footballer too.
+    He is also a principal member of Jaguar Sports Coaching.
+    Since 2017 he is the coach of fellow Romanian Ana Bogdan.
+    The stela is dedicated by Ruiu to his parents, his father Teti Djawia and his mother Ahhotep.
+    Before playing league football he played at Tocumwal, a club which he now coaches.
+    He is the nephew of legendary Thacholi Othenan.
+    He is currently playing for HK Nitra of the Slovak Extraliga (TIPSPORT LIGA).
+  -- add k-d tree and random projection results here --
+
+QUERY: He was detained after returning to his native Pakistan to visit his wife and was captured by Pakistani authorities, who handed him over to the CIA.
+  -- brute force --
+    He subsequently was arrested, court-martialed, and sentenced to be shot.
+    His arrest taking place shortly after midnight, he successfully escaped custody twice before finally being returned in the prison attached to the Yorkville Court at the end of the day.
+    Members of his family believe he has been abducted by pro-government supporters because he was investigating the alleged use of chemical weapons, charges that was denied by the government of Sri Lanka.
+    Saudi security officials reported he was transferred to Saudi Arabian custody in November 2005.
+    He was one of the founder leaders of the Praja Mandal Movement in undivided Punjab before Independence and was detained by the British during the Quit India Movement.
+    During his travel, he witnessed the events at Mhow, worked for the Rani of Jhansi for a few months, and witnessed the defeat of Jhansi, visited Ayodhya, eventually returning penniless to his village.
+    After leaving Afghanistan during the Russian invasion, he traveled around the world and settled in the United States.
+    At the time, he said that he accepted the post for the sake of the "oppressed, down-trodden and marginalized" of Pakistan, and that he had dedicated his life to the "struggle for human equality, social justice, religious freedom, and to uplift and empower religious minorities' communities."
+    He was born in Oruzgan and attended a maddressa in Quetta, Pakistan.
+    He resigned after he was arrested on charges related to child pornography.
+  -- HNSW (M=16, efc=200, ef=50) --
+    He subsequently was arrested, court-martialed, and sentenced to be shot.
+    His arrest taking place shortly after midnight, he successfully escaped custody twice before finally being returned in the prison attached to the Yorkville Court at the end of the day.
+    Members of his family believe he has been abducted by pro-government supporters because he was investigating the alleged use of chemical weapons, charges that was denied by the government of Sri Lanka.
+    Saudi security officials reported he was transferred to Saudi Arabian custody in November 2005.
+    He was one of the founder leaders of the Praja Mandal Movement in undivided Punjab before Independence and was detained by the British during the Quit India Movement.
+    During his travel, he witnessed the events at Mhow, worked for the Rani of Jhansi for a few months, and witnessed the defeat of Jhansi, visited Ayodhya, eventually returning penniless to his village.
+    After leaving Afghanistan during the Russian invasion, he traveled around the world and settled in the United States.
+    At the time, he said that he accepted the post for the sake of the "oppressed, down-trodden and marginalized" of Pakistan, and that he had dedicated his life to the "struggle for human equality, social justice, religious freedom, and to uplift and empower religious minorities' communities."
+    He was born in Oruzgan and attended a maddressa in Quetta, Pakistan.
+    He resigned after he was arrested on charges related to child pornography.
+  -- add k-d tree and random projection results here --
+
+QUERY: Although phones are usually touched to Tags, this does not require any 'docking' or galvanic contact with the Tag, so they are still considered to be a non-contact technology.
+  -- brute force --
+    Smart Tag A tag containing GPS that could be attached to various objects, such as a brief case or pet.
+    Examples include the use of dual-mode handsets with both cellular and WiFi technologies and hand-off between the two.
+    This also allows for physical portability of home phone service, either temporarily (such as when spending a summer or winter traveling in a recreational vehicle), or when making a permanent relocation to another area code.
+    Many modern electronic devices, such as digital watches, smartphones, and tablet computers, have interfaces that allow them to be used as computer peripheral devices.
+    Nokia Sensor was a software package available on some mobile handsets manufactured by Nokia.
+    It is also the only clamshell phone from Motorola with Wi-Fi, as well as the only non-touchscreen Motorola with Wi-Fi in Europe.
+    The docking station provides power, and connectivity.
+    A courtesy telephone is a telephone located in airport terminals, large train stations, hotel lobbies, and other places where many travelers are expected, which is used to relay messages to a specific person.
+    The application is compatible with Android, iPhone, and Windows.
+    The PuzzlePhone was an uncompleted modular smartphone project by Circular Devices.
+  -- HNSW (M=16, efc=200, ef=50) --
+    Smart Tag A tag containing GPS that could be attached to various objects, such as a brief case or pet.
+    Examples include the use of dual-mode handsets with both cellular and WiFi technologies and hand-off between the two.
+    This also allows for physical portability of home phone service, either temporarily (such as when spending a summer or winter traveling in a recreational vehicle), or when making a permanent relocation to another area code.
+    Many modern electronic devices, such as digital watches, smartphones, and tablet computers, have interfaces that allow them to be used as computer peripheral devices.
+    Nokia Sensor was a software package available on some mobile handsets manufactured by Nokia.
+    It is also the only clamshell phone from Motorola with Wi-Fi, as well as the only non-touchscreen Motorola with Wi-Fi in Europe.
+    The docking station provides power, and connectivity.
+    A courtesy telephone is a telephone located in airport terminals, large train stations, hotel lobbies, and other places where many travelers are expected, which is used to relay messages to a specific person.
+    The application is compatible with Android, iPhone, and Windows.
+    The PuzzlePhone was an uncompleted modular smartphone project by Circular Devices.
+  -- add k-d tree and random projection results here --
+
