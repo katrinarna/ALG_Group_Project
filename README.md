@@ -14,6 +14,7 @@ The data are 50,000 English Wikipedia sentences embedded as 384-dimensional vect
 * At full dimension the KD-tree is exact but **slower than brute force** (≈ 0.8× speedup).
 * When the vectors are truncated to fewer dimensions, the KD-tree is **35–40× faster at d = 2–4**, still faster at d = 8–16, and **slower than brute force from d = 32 upwards**.
 * The break-even point (d ≈ 16) matches the rule of thumb that KD-trees only help when n ≫ 2^d (here n = 50,000 ≈ 2^15.6). This is the *curse of dimensionality*.
+* **Distance concentration** explains it: the distance to the 10th nearest neighbour divided by the median distance to all points rises from 0.02 at d = 2 to 0.75 at d = 384, so in high dimensions the neighbours barely stand out and the tree cannot prune.
 
 Full tables are in `wikipedia_nn_data/exact_search_results.csv` and `wikipedia_nn_data/dimensionality_results.csv`. Timings vary by a few milliseconds between runs.
 
@@ -24,12 +25,10 @@ Full tables are in `wikipedia_nn_data/exact_search_results.csv` and `wikipedia_n
 ├── 01_data_preparation.ipynb         Sample sentences and compute embeddings
 ├── 02_brute_force_baseline.ipynb     Brute-force search, ground truth, baseline timing
 ├── 03_kd_tree.ipynb                  KD-tree vs. brute force at 384 dimensions
-├── 04_dimensionality_analysis.ipynb  Both methods for d = 2 … 384
+├── 04_dimensionality_analysis.ipynb  Both methods for d = 2 … 384, plus distance concentration
+├── 07_presentation_figures.ipynb     KD-tree and recall@10 illustrations for the slides
 ├── evaluation.py                     Shared recall@k and timing functions
-├── figures/                          Presentation figures (each .py script makes its .png)
-│   ├── distance_concentration.py     10th-NN distance ÷ median distance vs. dimension
-│   ├── kd_tree_diagram.py            2-D KD-tree partition illustration
-│   └── recall_diagram.py             Recall@10 example
+├── figures/                          Presentation figures (PNG), saved by notebooks 04 and 07
 └── wikipedia_nn_data/
     ├── sentences.json                50,000 database sentences
     ├── query_sentences.json          500 query sentences
@@ -38,7 +37,8 @@ Full tables are in `wikipedia_nn_data/exact_search_results.csv` and `wikipedia_n
     ├── ground_truth.npy              Exact top-10 neighbours of each query (500 × 10)
     ├── baseline_results.csv          Brute-force results (notebook 02)
     ├── exact_search_results.csv      Brute force + KD-tree results (notebook 03)
-    └── dimensionality_results.csv    Results per dimension (notebook 04)
+    ├── dimensionality_results.csv    Results per dimension (notebook 04)
+    └── distance_concentration_results.csv  10th-NN distance ÷ median distance per dimension (notebook 04)
 ```
 
 ## How to run
@@ -48,7 +48,8 @@ Run the notebooks in order from the project folder (the data paths are relative 
 1. **`01_data_preparation.ipynb`** *(optional)*: downloads the dataset from Hugging Face and encodes all sentences, which takes several minutes. The output files are already included in `wikipedia_nn_data/`, so this step can be skipped.
 2. **`02_brute_force_baseline.ipynb`**: computes the ground truth and the brute-force baseline.
 3. **`03_kd_tree.ipynb`**: builds and evaluates the KD-tree.
-4. **`04_dimensionality_analysis.ipynb`**: repeats the comparison for different dimensions (takes a few minutes).
+4. **`04_dimensionality_analysis.ipynb`**: repeats the comparison for different dimensions and measures distance concentration (takes a few minutes).
+5. **`07_presentation_figures.ipynb`** *(optional)*: draws the illustration figures used in the presentation.
 
 Notebooks 03 and 04 depend on files written by notebook 02.
 
