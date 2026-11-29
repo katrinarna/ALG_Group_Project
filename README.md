@@ -26,6 +26,10 @@ Full tables are in `wikipedia_nn_data/exact_search_results.csv` and `wikipedia_n
 ├── 03_kd_tree.ipynb                  KD-tree vs. brute force at 384 dimensions
 ├── 04_dimensionality_analysis.ipynb  Both methods for d = 2 … 384
 ├── evaluation.py                     Shared recall@k and timing functions
+├── figures/                          Presentation figures (each .py script makes its .png)
+│   ├── distance_concentration.py     10th-NN distance ÷ median distance vs. dimension
+│   ├── kd_tree_diagram.py            2-D KD-tree partition illustration
+│   └── recall_diagram.py             Recall@10 example
 └── wikipedia_nn_data/
     ├── sentences.json                50,000 database sentences
     ├── query_sentences.json          500 query sentences
