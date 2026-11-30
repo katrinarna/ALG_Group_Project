@@ -1,0 +1,9 @@
+algorithm,dimension,k,recall_at_10,query_time_ms
+Random projection + KDTree (dense vectors),74305,8,0.0034000000000000002,0.20926083403173834
+Random projection + KDTree (dense vectors),74305,16,0.016800000000000006,0.6422862500185147
+Random projection + KDTree (dense vectors),74305,32,0.056600000000000004,1.7462675819988362
+Random projection + KDTree (dense vectors),74305,64,0.13820000000000002,5.386209418007638
+Random projection + KDTree (dense vectors),74305,128,0.2818,10.427916168002412
+Random projection + KDTree (dense vectors),74305,780,0.6544000000000001,45.31877650000388
+Random projection + KDTree (dense vectors),74305,1805,0.7696000000000001,84.48440283199307
+Random projection + KDTree (dense vectors),74305,3749,0.8260000000000001,116.30511608195957
